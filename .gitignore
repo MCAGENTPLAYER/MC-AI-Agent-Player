@@ -1,0 +1,40 @@
+# Gradle
+build/
+bin/
+.gradle/
+*.log
+build_log*.txt
+
+# 后端（不开源，严禁提交）
+backend/
+../aicore-lite/
+.env
+*.env
+
+# 第三方依赖源码/产物
+top/
+lib/
+libs/
+META-INF/
+mdk.zip
+*.zip
+*.jar
+*.exe
+
+# 图片资源（个人素材）
+GH.png
+skin*.png
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 运行产物
+run/
+logs/
+crash-reports/
+
+# 系统
+.DS_Store
+Thumbs.db
