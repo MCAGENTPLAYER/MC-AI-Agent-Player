@@ -18,8 +18,9 @@ libs/
 META-INF/
 mdk.zip
 *.zip
-*.jar
 *.exe
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
 
 # 图片资源（个人素材）
 GH.png
